@@ -1,0 +1,69 @@
+body {
+  font-family: 'Poppins', sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+  background: linear-gradient(135deg,#0f2027,#203a43,#2c5364);
+  color: white;
+  overflow: hidden;
+}
+
+.container {
+  text-align: center;
+  background-color: rgba(0,0,0,0.6);
+  padding: 40px 60px;
+  border-radius: 20px;
+  box-shadow: 0 0 30px rgba(255,255,255,0.2);
+}
+
+.screen.hidden { display: none; }
+
+h1 { font-family:'Montserrat',sans-serif; font-weight:700; font-size:48px; }
+h2 { font-family:'Montserrat',sans-serif; font-weight:600; font-size:28px; margin-bottom:30px; }
+
+.btn {
+  padding: 15px 30px; margin:10px; font-size:20px;
+  border:none; border-radius:12px; cursor:pointer;
+  background: linear-gradient(145deg,#ff6a00,#ee0979);
+  color:white; transition: all 0.3s ease;
+}
+.btn:hover { transform: scale(1.1); }
+
+.choices { display:flex; justify-content:center; gap:20px; margin-bottom:30px; }
+.vs-container { display:flex; justify-content:center; align-items:center; gap:50px; margin-bottom:20px; }
+.player, .computer { text-align:center; }
+.emoji { font-size:60px; margin-top:10px; display:inline-block; }
+
+.player-emoji { transform: rotate(-25deg); }
+.computer-emoji { transform: rotate(25deg) scaleX(-1); }
+
+.result-text p { font-size:24px; font-weight:bold; margin-bottom:20px; }
+
+.scoreboard-rect {
+  display:inline-block;
+  padding:10px 30px;
+  margin-bottom:20px;
+  font-size:24px;
+  font-weight:bold;
+  background-color: rgba(255,255,255,0.1);
+  border-radius:12px;
+}
+
+@keyframes pop {0%{transform:scale(1);}50%{transform:scale(1.2);}100%{transform:scale(1);}}
+.pop {animation: pop 0.3s ease;}
+
+@keyframes sway {
+  0%   { transform: translateY(0px) rotate(var(--base-rotate)); }
+  25%  { transform: translateY(-5px) rotate(var(--base-rotate)); }
+  50%  { transform: translateY(5px) rotate(var(--base-rotate)); }
+  75%  { transform: translateY(-5px) rotate(var(--base-rotate)); }
+  100% { transform: translateY(0px) rotate(var(--base-rotate)); }
+}
+.sway { animation: sway 1s ease-in-out 1; }
+
+.sad { animation: sadEffect 0.8s ease-in-out 1; }
+@keyframes sadEffect { 0%{transform:rotate(0deg) scale(1);}50%{transform:rotate(-10deg) scale(0.9);}100%{transform:rotate(0deg) scale(1);} }
+
+canvas { position: fixed; top:0; left:0; pointer-events:none; z-index:999; }

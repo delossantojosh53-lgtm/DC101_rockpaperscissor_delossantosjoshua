@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rock Paper Scissors Best of 10</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="confetti"></canvas>
+<div class="container">
+
+  <!-- Start Screen -->
+  <div id="start-screen" class="screen">
+    <h1>Rock Paper Scissors</h1>
+    <button id="start-btn" class="btn">Start Game</button>
+  </div>
+
+  <!-- Pick Screen -->
+  <div id="pick-screen" class="screen hidden">
+    <h2>Pick your move:</h2>
+    <div class="choices">
+      <button class="choice btn" data-choice="rock">✊🏻</button>
+      <button class="choice btn" data-choice="paper">🖐🏻</button>
+      <button class="choice btn" data-choice="scissors">✌🏻</button>
+    </div>
+  </div>
+
+  <!-- Versus Screen -->
+  <div id="versus-screen" class="screen hidden">
+    <div class="scoreboard-rect">
+      <span id="scoreboard-text">0 - 0</span>
+    </div>
+
+    <div class="vs-container">
+      <div class="computer">
+        <p>Computer</p>
+        <div id="computer-emoji" class="emoji computer-emoji">❓</div>
+      </div>
+
+      <div class="result-text">
+        <p id="winner">VS</p>
+      </div>
+
+      <div class="player">
+        <p>You</p>
+        <div id="player-emoji" class="emoji player-emoji">❓</div>
+      </div>
+    </div>
+
+    <button id="next-round" class="btn">Next Round</button>
+  </div>
+
+</div>
+<script src="script.js"></script>
+</body>
+</html>
